@@ -1,0 +1,2 @@
+Get-WindowsFeature FS-FileServer
+Install-WindowsFeature FS-FileServer -IncludeManagementTools
